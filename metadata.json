@@ -1,0 +1,6 @@
+{
+  "name": "Pristine Building Solutions",
+  "description": "South Yorkshire’s Leading Building Company. Specialising in high-quality Extensions, New Build Homes, Structural Alterations, and Renovations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
